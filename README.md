@@ -5,7 +5,7 @@
 A native Markdown writing app for macOS 14+. Plain local files, multilingual typography across 8 scripts, and no generative AI.
 
 - **Website**: [soliko.page](https://soliko.page)
-- **Download (macOS 14+, Apple Silicon & Intel)**: [soliko-1.0.0.dmg](https://downloads.soliko.page/soliko-1.0.0.dmg)
+- **Download (macOS 14+, Apple Silicon & Intel)**: [soliko-1.0.1.dmg](https://downloads.soliko.page/soliko-1.0.1.dmg)
 - **Pricing**: 14-day full-featured free trial (no credit card), then **$29 once** (up to 2 personal Macs, includes all v1.x updates)
 - **Support**: [hi@soliko.page](mailto:hi@soliko.page)
 
