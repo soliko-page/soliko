@@ -10,6 +10,7 @@ Native Markdown writing for Mac. Your own quiet space, where outside voices ente
 - **Download (macOS 14+, Apple Silicon & Intel)**: [soliko-1.0.2.dmg](https://downloads.soliko.page/soliko-1.0.2.dmg)
 - **Pricing**: 14-day full-featured free trial (no credit card), then **$29 once** for up to 2 personal Macs (includes all v1.x updates)
 - **Press Kit**: [soliko.page/press](https://soliko.page/press/)
+- **Product Hunt**: [producthunt.com/products/soliko](https://www.producthunt.com/products/soliko)
 - **Support**: [hi@soliko.page](mailto:hi@soliko.page)
 
 ---
